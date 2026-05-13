@@ -1,0 +1,12 @@
+{
+  "pet_size": "small",
+  "always_on_top": true,
+  "water_enabled": true,
+  "water_interval_minutes": 40,
+  "study_break_enabled": true,
+  "study_break_interval_minutes": 20,
+  "sleep_enabled": true,
+  "sleep_time": "23:30",
+  "inactive_enabled": true,
+  "inactive_interval_minutes": 30
+}

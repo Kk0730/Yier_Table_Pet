@@ -1,0 +1,2 @@
+Put your Gemini API key in a file named gemini_key.txt in this folder.
+Only paste the key itself. Do not add quotes or extra notes！！！
